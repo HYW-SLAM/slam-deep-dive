@@ -1,0 +1,23 @@
+# 数据与结果文件不进版本库
+data/
+datasets/
+results/*.pcd
+results/*.ply
+results/*.bag
+results/*.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# C++ / CMake
+build/
+cmake-build-*/
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
